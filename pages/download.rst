@@ -35,15 +35,12 @@ Source
 .. class:: download_menu
 
 * `3.12 Source (tar.gz)`__; `3.12 Source (zip)`__.
-* `3.11 Source (tar.gz)`__; `3.11 Source (zip)`__.
 * `2.7 Source (tar.gz)`__; `2.7 Source (zip)`__.
 
-.. __: https://downloads.python.org/pypy/pypy3.12-v8.0.1-src.tar.gz
-.. __: https://downloads.python.org/pypy/pypy3.12-v8.0.1-src.zip
-.. __: https://downloads.python.org/pypy/pypy3.11-v8.0.1-src.tar.gz
-.. __: https://downloads.python.org/pypy/pypy3.11-v8.0.1-src.zip
-.. __: https://downloads.python.org/pypy/pypy2.7-v8.0.1-src.tar.gz
-.. __: https://downloads.python.org/pypy/pypy2.7-v8.0.1-src.zip
+.. __: https://downloads.python.org/pypy/pypy3.12-v8.1.1-src.tar.gz
+.. __: https://downloads.python.org/pypy/pypy3.12-v8.1.1-src.zip
+.. __: https://downloads.python.org/pypy/pypy2.7-v8.1.1-src.tar.gz
+.. __: https://downloads.python.org/pypy/pypy2.7-v8.1.1-src.zip
 
 
 More information

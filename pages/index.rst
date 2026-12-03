@@ -53,7 +53,7 @@ A `fast`_, `compliant`_ alternative implementation of `Python`_
 
 .. class:: small
 
-On average, PyPy 3.12 is **about 4 times faster** than CPython 3.11. We currently support Python 3.12, 3.11 and 2.7.
+On average, PyPy 3.12 is **about 3.2 times faster** than CPython 3.11. We currently support Python 3.12, and 2.7.
 
 .. raw:: html
 
