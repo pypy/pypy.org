@@ -84,7 +84,7 @@ We provide binary builds for:
 PyPy supports Windows 32-bit, Linux PPC64 big- and little-endian, Linux ARM
 32 bit, RISC-V RV64IMAFD Linux, and s390x Linux but does not release binaries.
 Please reach out to us if you wish to sponsor binary releases for those
-platforms. Downstream packagers provide binary builds for debian, Fedora,
+platforms. Downstream packagers provide binary builds for Debian, Fedora,
 conda, OpenBSD, FreeBSD, Gentoo, and more.
 
 .. _`PyPy and CPython`: https://speed.pypy.org
@@ -95,7 +95,7 @@ What else is new?
 
 For more information about the release, see the `full changelog`_.
 
-Please update, and continue to help us make pypy better.
+Please update, and continue to help us make PyPy better.
 
 Cheers,
 The PyPy Team
